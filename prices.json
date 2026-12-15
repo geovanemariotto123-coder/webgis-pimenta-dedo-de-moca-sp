@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-12T06:49:54-03:00",
-  "updated_at_display": "12/12/2026 às 06:49",
+  "updated_at": "2026-12-15T11:16:01-03:00",
+  "updated_at_display": "15/12/2026 às 11:16",
   "sources": {
     "ceagesp": {
       "product": "Pimenta dedo-de-moça",
-      "date": "11/12/2026",
+      "date": "14/12/2026",
       "unit": "kg",
-      "low": 24.53,
-      "common": 27.46,
-      "high": 29.47,
+      "low": 24.92,
+      "common": 27.34,
+      "high": 29.7,
       "source_url": "https://ceagesp.gov.br/cotacoes/",
       "status": "ok"
     },
@@ -240,6 +240,12 @@
         "low": 24.53,
         "common": 27.46,
         "high": 29.47
+      },
+      {
+        "date": "14/12/2026",
+        "low": 24.92,
+        "common": 27.34,
+        "high": 29.7
       }
     ],
     "ceasa_campinas": [
