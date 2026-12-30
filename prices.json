@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-28T23:01:21-03:00",
-  "updated_at_display": "28/12/2026 às 23:01",
+  "updated_at": "2026-12-30T20:52:13-03:00",
+  "updated_at_display": "30/12/2026 às 20:52",
   "sources": {
     "ceagesp": {
       "product": "Pimenta dedo-de-moça",
-      "date": "23/12/2026",
+      "date": "30/12/2026",
       "unit": "kg",
-      "low": 24.84,
-      "common": 28.11,
-      "high": 31.37,
+      "low": 25.0,
+      "common": 28.34,
+      "high": 31.67,
       "source_url": "https://ceagesp.gov.br/cotacoes/",
-      "status": "erro na atualização; mantido último valor válido"
+      "status": "ok"
     },
     "ceasa_campinas": {
       "product": "Pimenta ardida/vermelha",
@@ -20,7 +20,7 @@
       "common": 32.0,
       "high": 35.0,
       "source_url": "https://ceasacampinas.com.br/sites/ceasacampinas.com.br/files/cotacoes/2026/12/28%2012%202026.pdf",
-      "status": "ok"
+      "status": "erro na atualização; mantido último valor válido"
     }
   },
   "history": {
@@ -270,6 +270,12 @@
         "low": 24.84,
         "common": 28.11,
         "high": 31.37
+      },
+      {
+        "date": "30/12/2026",
+        "low": 25.0,
+        "common": 28.34,
+        "high": 31.67
       }
     ],
     "ceasa_campinas": [
@@ -288,6 +294,6 @@
     ]
   },
   "errors": [
-    "ceagesp: Lista de datas da CEAGESP não encontrada"
+    "ceasa_campinas: <urlopen error timed out>"
   ]
 }
